@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>💗 Typing Speed Test</h1>
+    <p>Type the text below as fast and as accurately as you can!</p>
+  </header>
+
+  <main class="container">
+    <section class="top-bar">
+      <div class="control">
+        <label for="duration">⏱ Duration</label>
+        <select id="duration">
+          <option value="15">15s</option>
+          <option value="30">30s</option>
+          <option value="60" selected>60s</option>
+        </select>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="label">WPM</span>
+          <span id="wpm">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">CPM</span>
+          <span id="cpm">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Accuracy</span>
+          <span id="accuracy">100%</span>
+        </div>
+        <div class="stat">
+          <span class="label">Time Left</span>
+          <span id="time">60</span>
+        </div>
+      </div>
+
+      <div class="control best-wrap">
+        <span class="best-label">🏆 Best WPM:</span>
+        <span id="best">0</span>
+      </div>
+    </section>
+
+    <section class="passage-card">
+      <div id="text" class="text" aria-label="Typing passage"></div>
+    </section>
+
+    <section class="input-card">
+      <textarea id="input" placeholder="Click here and start typing..." spellcheck="false"></textarea>
+    </section>
+
+    <section class="buttons">
+      <button id="start">Start</button>
+      <button id="restart">Restart</button>
+      <button id="new">New Passage</button>
+    </section>
+
+    <footer class="tips">
+      Tip: WPM is calculated as <strong>(correct characters / 5) per minute</strong>.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
